@@ -42,7 +42,7 @@ function CreateTrip() {
         .filter(Boolean);
 
       const { data } = await axios.post(
-        "http://localhost:5000/api/trips/create",
+        "/api/trips/create",
         {
           title,
           destination,

@@ -18,7 +18,7 @@ function Trips() {
     try {
       const userInfo = JSON.parse(localStorage.getItem("userInfo"));
       const { data } = await axios.get(
-        `http://localhost:5000/api/trips/${userInfo.user._id}`
+        `/api/trips/${userInfo.user._id}`
       );
 
       setTrips(data);
@@ -31,7 +31,7 @@ function Trips() {
     try {
       const userInfo = JSON.parse(localStorage.getItem("userInfo"));
       const { data } = await axios.delete(
-        `http://localhost:5000/api/trips/${id}`,
+        `/api/trips/${id}`,
         {
           data: {
             userId: userInfo.user._id

@@ -19,7 +19,7 @@ function Dashboard() {
       }
 
       const { data } = await axios.get(
-        `http://localhost:5000/api/trips/${userInfo.user._id}`
+        `/api/trips/${userInfo.user._id}`
       );
 
       setTrips(data);

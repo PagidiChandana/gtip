@@ -41,7 +41,7 @@ function EditTrip() {
   const fetchTrip = async () => {
     try {
       const { data: singleTrip } = await axios.get(
-        `http://localhost:5000/api/trips/single/${id}`
+        `/api/trips/single/${id}`
       );
 
       setTitle(singleTrip.title);
@@ -75,7 +75,7 @@ function EditTrip() {
         .filter(Boolean);
 
       const { data } = await axios.put(
-        `http://localhost:5000/api/trips/${id}`,
+        `/api/trips/${id}`,
         {
           title,
           destination,

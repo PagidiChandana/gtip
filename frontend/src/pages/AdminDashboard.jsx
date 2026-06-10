@@ -18,7 +18,7 @@ function AdminDashboard() {
   const fetchAdminOverview = async () => {
     try {
       const { data } = await axios.get(
-        `http://localhost:5000/api/admin/overview?adminId=${adminId}`
+        `/api/admin/overview?adminId=${adminId}`
       );
 
       setUsers(data.users);
@@ -36,7 +36,7 @@ function AdminDashboard() {
 
     try {
       const { data } = await axios.delete(
-        `http://localhost:5000/api/admin/users/${id}`,
+        `/api/admin/users/${id}`,
         {
           data: { adminId }
         }
@@ -56,7 +56,7 @@ function AdminDashboard() {
 
     try {
       const { data } = await axios.delete(
-        `http://localhost:5000/api/admin/trips/${id}`,
+        `/api/admin/trips/${id}`,
         {
           data: { adminId }
         }

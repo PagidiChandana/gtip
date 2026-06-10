@@ -25,7 +25,7 @@ function TripDetails() {
   const fetchTripDetails = async () => {
     try {
       const { data } = await axios.get(
-        `http://localhost:5000/api/trips/single/${id}`
+        `/api/trips/single/${id}`
       );
 
       setTrip(data);
@@ -37,7 +37,7 @@ function TripDetails() {
   const fetchItinerary = async () => {
     try {
       const { data } = await axios.get(
-        `http://localhost:5000/api/itinerary/${id}`
+        `/api/itinerary/${id}`
       );
 
       setItineraries(data);
@@ -51,7 +51,7 @@ function TripDetails() {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:5000/api/itinerary/add",
+        "/api/itinerary/add",
         {
           trip: id,
           day,
@@ -71,7 +71,7 @@ function TripDetails() {
   const fetchExpenses = async () => {
     try {
       const { data } = await axios.get(
-        `http://localhost:5000/api/expenses/${id}`
+        `/api/expenses/${id}`
       );
 
       setExpenses(data);
@@ -85,7 +85,7 @@ function TripDetails() {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:5000/api/expenses/add",
+        "/api/expenses/add",
         {
           trip: id,
           title,
